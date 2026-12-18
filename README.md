@@ -30,4 +30,4 @@ I build AI agent tooling and TypeScript platforms. I started out in UI design an
 
 ### 📫 Reach me
 
-[codesigner20@gmail.com](mailto:codesigner20@gmail.com)
+[sonisukh@outlook.com](mailto:sonisukh@outlook.com)
