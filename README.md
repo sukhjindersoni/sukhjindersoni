@@ -22,11 +22,9 @@ I build AI agent tooling and TypeScript platforms. I started out in UI design an
 
 ### 🔨 Now building
 
-| | |
-|---|---|
-| **Agent Hub** | Portable skills, roles and guardrails for Claude Code, Copilot, Codex and Gemini CLI. Agents go from ticket to draft PR and stop where a human must decide. |
-| **Zenith** | A productivity platform covering tasks, time, knowledge, finance and wellness. Built as a TypeScript monorepo with Next.js, tRPC and Prisma. |
-| **Clipping Studio** | Finds trending gaming streams, cuts vertical clips and queues them for review before publishing. Creator permission is checked first. |
+- **Agent Hub**: Portable skills, roles and guardrails for Claude Code, Copilot, Codex and Gemini CLI. Agents go from ticket to draft PR and stop where a human must decide.
+- **Zenith**: A productivity platform covering tasks, time, knowledge, finance and wellness. Built as a TypeScript monorepo with Next.js, tRPC and Prisma.
+- **Clipping Studio**: Finds trending gaming streams, cuts vertical clips and queues them for review before publishing. Creator permission is checked first.
 
 <sub>These repos are private for now. Contribution counts above include private work.</sub>
 
